@@ -1,0 +1,66 @@
+body {
+    background-color: rgb(228, 214, 195);
+}
+
+.centro {
+    text-align: center;
+}
+
+img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #000; 
+    object-position: center 10%;
+}
+
+p {
+    margin-bottom: 15px;
+    font-size: 15px;
+
+}
+
+h1 {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.buscape {
+    margin: 20px;
+    padding: 5px;
+}
+
+h2 {
+    
+    font-size: 25px;
+    margin: 15px;
+    padding: 5px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.block {
+    display: block;
+    color: rgb(11, 7, 74);
+    line-height: 2;
+}
+
+.block:visited {
+    color: rgb(242, 67, 67);
+}
+
+.rodape {
+    padding: 2px;
+    margin: 3px;
+}
+
+
+
+@media (max-width: 600px) {
+    h1 {font-size: 20px;}
+    h2 { font-size: 18px;}
+    img { width: 80px; height: 80px;}
+}
